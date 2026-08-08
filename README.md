@@ -10,12 +10,12 @@ Feature engineering
 Model building
 Model evaluation
 
-Dataset:
+## Dataset:
 Records: 300,153
 Columns: 12
 Target variable: price
 
-Data Preprocessing:
+## Data Preprocessing:
 The following preprocessing steps were performed:
 Removed the unnecessary index column: Unnamed: 0	
 Checked for missing values: no null values
@@ -25,25 +25,27 @@ Split the dataset into training and testing sets.
 Trained multiple regression models.
 Evaluated models using multiple regression metrics.
 
-Machine Learning Models:
+## Machine Learning Models:
 1. Linear Regression
 2. Decision Tree Regressor
 3. Random Forest Regressor
 
-Model Performance:
+## Model Performance:
 R² Score
 MAE — Mean Absolute Error
 MAPE — Mean Absolute Percentage Error
 MSE — Mean Squared Error
 RMSE — Root Mean Squared Error
 
-Model	                R² Score	MAE	      MAPE	   MSE	          RMSE
-Linear Regression   	0.9046	  4,624.14	43.51%	 49,189,618.93	7,013.53
-Decision Tree       	0.9767	  1,130.54	7.19%	   11,986,350.13	3,462.13
-Random Forest	        0.9845	  1,090.32	7.13%	   8,009,966.40	  2,830.19
+
+| Model                |   R² Score |          MAE |      MAPE |         RMSE |
+| -------------------- | ---------: | -----------: | --------: | -----------: |
+| Linear Regression    |     0.9046 |     4,624.14 |    43.51% |     7,013.53 |
+| Decision Tree        |     0.9767 |     1,130.54 |     7.19% |     3,462.13 |
+| **Random Forest**    | **0.9845** | **1,090.32** | **7.13%** | **2,830.19** |
 
 
-Best Model: Random Forest
+## Best Model: Random Forest
 The Random Forest Regressor achieved the best overall performance.
 
 Random Forest Results
@@ -57,9 +59,9 @@ An R² score of 0.9845 means that the model explains approximately 98.45% of the
 Random Forest performed significantly better than Linear Regression and Decision Tree, indicating that flight pricing involves 
 complex non-linear relationships and feature interactions.
 
-Technology Used:
+## Technology Used:
 Python | Pandas | NumPy | Matplotlib | Seaborn | Scikit-learn | Jupyter Notebook
 
-Conclusion
+## Conclusion:
 The Random Forest Regressor was the best-performing model, achieving an R² of 98.45% and MAPE of 7.13%.
 The project demonstrates how machine learning can be used to predict flight prices and support data-driven airline pricing and revenue management.
